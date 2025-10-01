@@ -5,10 +5,15 @@
       :seconds="timer.seconds"
       :onSetSeconds="timer.setCountdown"
     />
-    <div class="space-x-2 mt-4>
+    <div class="space-x-2 mt-4">
       <TimerButton @click="timer.setCountup">Count Up</TimerButton>
       <input 
-        type="number">
+        type="number"
+        class="w-24 text-center border rounded mr-2"
+        min="0"
+        v-model.number="inputSec"
+      />
+      <TimerButton @click="() => timer.setCountDown(inputSec)">Count Down</TimerButton>
     </div>
     <div class="space-x-2 mt-4">
       <TimerButton v-if="!timer.isRunning" @click="timer.start">Start</TimerButton>

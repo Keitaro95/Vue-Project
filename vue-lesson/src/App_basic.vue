@@ -88,6 +88,7 @@ console.log(courseInfo.sections.value)
   <h2>Instructor bio: {{ instructor.bio }}</h2>
   <h2>Instructor sns X: {{ instructor.sns.x }}</h2>
   <h2>Instructor sns X: {{ instructor.email }}</h2>
+  <!-- 先頭にあるcourseInfoにrefがついていないのでvalueをつける必要がある -->
   <h2>Course Info Sections: {{ courseInfo.sections.value }}</h2>
   <!-- そのまま使える -->
   <h2>Course Info Sections: {{ sections }}</h2>

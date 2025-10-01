@@ -6,7 +6,7 @@ import { createApp } from "vue";
 // import App2 from './App2.vue';
 // import App3 from './App3.vue';
 // import App4 from './App4.vue';
-import App5 from './App5.vue';
+import App5 from './App5_watch.vue';
 
 
 // 単一コンポーネントを引数にとって、アプリをcreateする
